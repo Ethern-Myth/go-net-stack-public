@@ -245,6 +245,6 @@ That is the point.
 
 Working Prototype on the way.
 
-![Prototype](screenshots\go-net-prototype.png)
+![Prototype](screenshots/go-net-prototype.png)
 
-![Prototype Test](screenshots\go-net-prototype-test.png)
+![Prototype Test](screenshots/go-net-prototype-test.png)
